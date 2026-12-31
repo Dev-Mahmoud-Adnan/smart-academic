@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0f766e;
+  --color-brand-dark: #0b5a54;
+  --color-brand-soft: #e1f2ef;
+  --color-line: #d9e2df;
+  --color-line-strong: #b8c6c2;
+  --color-ground: #f4f7f6;
+  --color-muted: #4b5b57;
+  --color-danger: #9b1c1c;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-ground);
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
